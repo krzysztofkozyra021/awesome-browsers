@@ -179,6 +179,8 @@ Browsers offer specialized tools for web developers to test, debug, and optimize
     
     - **[MetaGer](https://metager.org/)** - Privacy-focused meta search engine from Germany with its own web crawler
 
+    - **[NeoSearch](https://neosearch.org/)** - Privacy-first, ad-free search engine that uses AI to categorize, enhance and summarize the top 20 Google results. No frills UI. 
+
 # Privacy & Security
 
 - ## Privacy Testing Tools

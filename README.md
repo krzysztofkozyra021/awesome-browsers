@@ -53,7 +53,7 @@
 
     - [Mozilla Firefox](#mozilla-firefox) 💻 - **(and browsers based on)** 
         - [Floorp](#floorp) 🌐 🛡️ 
-        - [Libre Wolf](#libre-wolf) 🌐 🛡️ 
+        - [LibreWolf](#librewolf) 🌐 🛡️ 
         - [Tor Browser](#tor-browser) 🌐 💻 🛡️  
         - [Mullvad Browser](#mullvad-browser) - **( based on Tor )** 🌐 🛡️
         - [Waterfox](#waterfox) 🌐 🛡️
@@ -545,7 +545,7 @@ Firefox Nightly is the bleeding-edge development version of Firefox, updated dai
 A privacy-focused fork of Firefox, Floorp is developed by a Japanese student group aiming to create a more user-friendly and lightweight version of Firefox. It offers a minimalist interface and removes some of the telemetry features found in the original Firefox. Although relatively unknown, it's gaining traction among users seeking a streamlined, privacy-first browsing experience with familiar Firefox features
 
 
-## [Libre Wolf](https://librewolf.net/)
+## [LibreWolf](https://librewolf.net/)
 LibreWolf is like Firefox, but even more hardcore about privacy. It strips out all telemetry (data collection) and enforces stronger privacy settings. It's great for people who want the security of Firefox without any of the tracking. The downside is it doesn't always get updates as fast, and the setup can be a bit tricky for new users
 
 
